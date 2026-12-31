@@ -1,0 +1,6 @@
+body { font: 1.1rem/1.5 system-ui, sans-serif; margin: 0; background: #f3f4f7; color: #202636; }
+main { max-width: 32rem; margin: 8vh auto; padding: 2rem; background: white; border-top: .35rem solid #83345c; }
+label, input, textarea { display: block; }
+input, textarea { width: 100%; box-sizing: border-box; padding: .65rem; font: inherit; margin: .3rem 0 1rem; }
+button { background: #702647; color: white; padding: .65rem 1.2rem; border: 0; font: inherit; cursor: pointer; }
+#result { font-weight: 600; }
