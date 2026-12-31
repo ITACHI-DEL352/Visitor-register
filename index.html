@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visitor Sign-In</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Visitor Sign-In</h1>
+    <p>Record who has arrived and whom they are visiting.</p>
+    <form id="entry">
+      <label for="name">Visitor name</label>
+      <input id="name" name="name" placeholder="e.g. Bola" required>
+      <label for="host">Person to visit</label>
+      <input id="host" name="host" placeholder="e.g. Reception" required>
+      <button>Sign in</button>
+    </form>
+    <h2>Sign out</h2>
+    <label for="ref">Reference</label>
+    <input id="ref" placeholder="e.g. VIS-001">
+    <button type="button" id="signout">Sign out</button>
+    <p id="result" role="status"></p>
+    <h2>Still inside</h2>
+    <ul id="inside"></ul>
+  </main>
+</body>
+</html>
